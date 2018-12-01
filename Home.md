@@ -1,4 +1,5 @@
-**Welcome to my curated author & books wiki!**
+**Curated Author & Books Wiki!**
+* I curated list of books that I like/disliked, but learned something from :)
 
 **Still to read:**
 ***
